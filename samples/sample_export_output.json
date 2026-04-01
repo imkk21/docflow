@@ -1,0 +1,36 @@
+{
+  "job_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "document_id": "f0e1d2c3-b4a5-6789-fedc-ba9876543210",
+  "status": "finalized",
+  "exported_at": "2024-09-15T14:32:10.456789",
+  "data": {
+    "title": "Q3 2024 Financial Performance Report",
+    "category": "Financial",
+    "summary": "This report summarizes the financial performance of Acme Corporation for the third quarter of fiscal year 2024. Overall revenue increased by 18% year-over-year, driven primarily by strong growth in our enterprise software segment and expansion into new geographic markets.",
+    "keywords": [
+      "revenue",
+      "quarter",
+      "enterprise",
+      "software",
+      "operating",
+      "financial",
+      "growth",
+      "segment",
+      "expenses",
+      "income"
+    ],
+    "metadata": {
+      "original_filename": "sample_report.txt",
+      "file_type": ".txt",
+      "file_size_bytes": 2048,
+      "file_size_human": "2.0 KB",
+      "mime_type": "text/plain",
+      "checksum_md5": "d8e8fca2dc0f896fd7cb4cb0031ba249",
+      "word_count": 387,
+      "char_count": 2318,
+      "processed_at": "2024-09-15T14:31:58.123456"
+    },
+    "raw_text_preview": "Q3 2024 Financial Performance Report\n=====================================\n\nExecutive Summary\n-----------------\nThis report summarizes the financial performance of Acme Corporation...",
+    "status": "extracted"
+  }
+}

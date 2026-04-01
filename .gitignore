@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+venv/
+.venv/
+env/
+.env
+!.env.example
+
+# Node
+node_modules/
+.next/
+out/
+.npm
+*.log
+
+# Uploads (don't commit actual files)
+backend/uploads/
+!backend/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.override.yml
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

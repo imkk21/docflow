@@ -1,0 +1,16 @@
+field,value
+title,Q3 2024 Financial Performance Report
+category,Financial
+summary,"This report summarizes the financial performance of Acme Corporation for the third quarter of fiscal year 2024. Overall revenue increased by 18% year-over-year."
+keywords,"revenue, quarter, enterprise, software, operating, financial, growth, segment, expenses, income"
+metadata.original_filename,sample_report.txt
+metadata.file_type,.txt
+metadata.file_size_bytes,2048
+metadata.file_size_human,2.0 KB
+metadata.mime_type,text/plain
+metadata.checksum_md5,d8e8fca2dc0f896fd7cb4cb0031ba249
+metadata.word_count,387
+metadata.char_count,2318
+metadata.processed_at,2024-09-15T14:31:58.123456
+raw_text_preview,"Q3 2024 Financial Performance Report..."
+status,extracted
